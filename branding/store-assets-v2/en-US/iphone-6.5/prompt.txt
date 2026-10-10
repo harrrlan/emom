@@ -1,0 +1,13 @@
+Mode: built-in image_gen
+Use case: ads-marketing
+Asset type: ONE English Apple App Store screenshot, portrait iPhone 6.5-inch format, target canvas 1242 x 2688 px, aspect ratio 1242:2688.
+Primary request: Design a completely NEW simple, clean, contemporary promotional image for the EMOM workout timer. Calm editorial Swiss typography and warm off-white background; no sci-fi or space imagery. This is a finished flat graphic, not a photo of a printed graphic.
+Input image 1: supporting compositing input, the actual English app screenshot. Preserve every UI detail and all UI wording, numbers, colors, proportions. Use it inside one large straight-on rounded screen panel. Do NOT redesign the application.
+Composition: quiet warm white canvas (#F5F3EE). Generous margins. At top left a small bold EMOM brand word in charcoal with a tiny orange accent dot. Below, a beautiful large bold modern sans-serif headline on two lines, left aligned, generous line spacing. Under that one short secondary line in muted charcoal. Below the text, a single very large upright app screenshot centered, using the provided screenshot exactly. Thin charcoal rounded frame and extremely subtle natural shadow; no 3D angled phone, no exaggerated device metal, no decorative objects. The screen should occupy about 73 percent of the width and the lower 73 percent of the height, fully visible with comfortable bottom margin. Let orange in the real app provide the accent.
+Text (verbatim, outside the real screenshot):
+Brand: "EMOM"
+Headline first line: "Make every"
+Headline second line: "minute count."
+Secondary line: "Your workout. Your pace."
+All headline text charcoal, not condensed or italic. Headline approximately 100px at target size. Small secondary line approximately 34px.
+Constraints: Exact English text, high legibility, clean hierarchy, professionally balanced whitespace, only one screenshot, preserve authentic app content. Opaque background. No stars, glow, neon, futuristic machinery, floating timer rings, textures, badges, extra feature icons, slogans, gradients or decorative clutter. The user rejected a previous black sci-fi background: this must feel entirely calmer, lighter and more modern.

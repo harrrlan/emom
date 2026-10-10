@@ -1,0 +1,3002 @@
+[
+  {
+    "locale": "de-DE",
+    "kind": "phone",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Jede Minute",
+        "size": 116,
+        "width": 653.010009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "zählt.",
+        "size": 116,
+        "width": 293.510009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Workout. Dein Tempo.",
+        "size": 36,
+        "width": 433.1300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.9",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Jede Minute",
+        "size": 116,
+        "width": 653.010009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "zählt.",
+        "size": 116,
+        "width": 293.510009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Workout. Dein Tempo.",
+        "size": 36,
+        "width": 433.1300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.5",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Jede Minute",
+        "size": 116,
+        "width": 653.010009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "zählt.",
+        "size": 116,
+        "width": 293.510009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Workout. Dein Tempo.",
+        "size": 36,
+        "width": 433.1300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "ipad-13",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Jede Minute",
+        "size": 88,
+        "width": 495.3900146484375,
+        "maxWidth": 725
+      },
+      {
+        "text": "zählt.",
+        "size": 88,
+        "width": 222.66000366210938,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Workout. Dein Tempo.",
+        "size": 28,
+        "width": 336.8800048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "phone",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Dein Workout.",
+        "size": 113,
+        "width": 722.2000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Deine Regeln.",
+        "size": 113,
+        "width": 709.72998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Übungen, Wiederholungen und Intervalle.",
+        "size": 36,
+        "width": 651.2000122070312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.9",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Dein Workout.",
+        "size": 113,
+        "width": 722.2000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Deine Regeln.",
+        "size": 113,
+        "width": 709.72998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Übungen, Wiederholungen und Intervalle.",
+        "size": 36,
+        "width": 651.2000122070312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.5",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Dein Workout.",
+        "size": 113,
+        "width": 722.2000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Deine Regeln.",
+        "size": 113,
+        "width": 709.72998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Übungen, Wiederholungen und Intervalle.",
+        "size": 36,
+        "width": 651.2000122070312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "ipad-13",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Dein Workout.",
+        "size": 88,
+        "width": 562.4199829101562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Deine Regeln.",
+        "size": 88,
+        "width": 552.7100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Übungen, Wiederholungen und Intervalle.",
+        "size": 28,
+        "width": 506.489990234375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "phone",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Jede Runde.",
+        "size": 116,
+        "width": 655.6199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Im Blick.",
+        "size": 116,
+        "width": 461.1700134277344,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Trainingsverlauf, bis ins Detail.",
+        "size": 36,
+        "width": 565.219970703125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.9",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Jede Runde.",
+        "size": 116,
+        "width": 655.6199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Im Blick.",
+        "size": 116,
+        "width": 461.1700134277344,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Trainingsverlauf, bis ins Detail.",
+        "size": 36,
+        "width": 565.219970703125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.5",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Jede Runde.",
+        "size": 116,
+        "width": 655.6199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Im Blick.",
+        "size": 116,
+        "width": 461.1700134277344,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Trainingsverlauf, bis ins Detail.",
+        "size": 36,
+        "width": 565.219970703125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "ipad-13",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Jede Runde.",
+        "size": 88,
+        "width": 497.3599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Im Blick.",
+        "size": 88,
+        "width": 349.8500061035156,
+        "maxWidth": 725
+      },
+      {
+        "text": "Dein Trainingsverlauf, bis ins Detail.",
+        "size": 28,
+        "width": 439.6199951171875,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "phone",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Dein Einsatz.",
+        "size": 116,
+        "width": 682.1199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "In Zahlen.",
+        "size": 116,
+        "width": 522.6199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Zeit, Wiederholungen und Workouts.",
+        "size": 36,
+        "width": 576.3300170898438,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.9",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Dein Einsatz.",
+        "size": 116,
+        "width": 682.1199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "In Zahlen.",
+        "size": 116,
+        "width": 522.6199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Zeit, Wiederholungen und Workouts.",
+        "size": 36,
+        "width": 576.3300170898438,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.5",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Dein Einsatz.",
+        "size": 116,
+        "width": 682.1199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "In Zahlen.",
+        "size": 116,
+        "width": 522.6199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Zeit, Wiederholungen und Workouts.",
+        "size": 36,
+        "width": 576.3300170898438,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "ipad-13",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Dein Einsatz.",
+        "size": 88,
+        "width": 517.469970703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "In Zahlen.",
+        "size": 88,
+        "width": 396.4700012207031,
+        "maxWidth": 725
+      },
+      {
+        "text": "Zeit, Wiederholungen und Workouts.",
+        "size": 28,
+        "width": 448.260009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "phone",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Setz dir Ziele.",
+        "size": 115,
+        "width": 723.75,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib dran.",
+        "size": 115,
+        "width": 560.6300048828125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Für jeden Tag, jede Woche, jeden Monat.",
+        "size": 36,
+        "width": 640.8800048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.9",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Setz dir Ziele.",
+        "size": 115,
+        "width": 723.75,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib dran.",
+        "size": 115,
+        "width": 560.6300048828125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Für jeden Tag, jede Woche, jeden Monat.",
+        "size": 36,
+        "width": 640.8800048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.5",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Setz dir Ziele.",
+        "size": 115,
+        "width": 723.75,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib dran.",
+        "size": 115,
+        "width": 560.6300048828125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Für jeden Tag, jede Woche, jeden Monat.",
+        "size": 36,
+        "width": 640.8800048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "ipad-13",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Setz dir Ziele.",
+        "size": 88,
+        "width": 553.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib dran.",
+        "size": 88,
+        "width": 429,
+        "maxWidth": 725
+      },
+      {
+        "text": "Für jeden Tag, jede Woche, jeden Monat.",
+        "size": 28,
+        "width": 498.4599914550781,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "phone",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hör den Takt.",
+        "size": 115,
+        "width": 696.22998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib im Flow.",
+        "size": 115,
+        "width": 723.0700073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Trainingssignale. Auch mit Displaysperre.",
+        "size": 36,
+        "width": 658.5999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.9",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hör den Takt.",
+        "size": 115,
+        "width": 696.22998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib im Flow.",
+        "size": 115,
+        "width": 723.0700073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Trainingssignale. Auch mit Displaysperre.",
+        "size": 36,
+        "width": 658.5999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "iphone-6.5",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hör den Takt.",
+        "size": 115,
+        "width": 696.22998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib im Flow.",
+        "size": 115,
+        "width": 723.0700073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Trainingssignale. Auch mit Displaysperre.",
+        "size": 36,
+        "width": 658.5999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "kind": "ipad-13",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hör den Takt.",
+        "size": 88,
+        "width": 532.77001953125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Bleib im Flow.",
+        "size": 88,
+        "width": 553.3099975585938,
+        "maxWidth": 725
+      },
+      {
+        "text": "Trainingssignale. Auch mit Displaysperre.",
+        "size": 28,
+        "width": 512.239990234375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "phone",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Make every",
+        "size": 115.5,
+        "width": 604.7999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "minute count.",
+        "size": 115.5,
+        "width": 722.5,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout. Your pace.",
+        "size": 36,
+        "width": 399.6000061035156,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.9",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Make every",
+        "size": 115.5,
+        "width": 604.7999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "minute count.",
+        "size": 115.5,
+        "width": 722.5,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout. Your pace.",
+        "size": 36,
+        "width": 399.6000061035156,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.5",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Make every",
+        "size": 115.5,
+        "width": 604.7999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "minute count.",
+        "size": 115.5,
+        "width": 722.5,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout. Your pace.",
+        "size": 36,
+        "width": 399.6000061035156,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "ipad-13",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Make every",
+        "size": 88,
+        "width": 460.79998779296875,
+        "maxWidth": 725
+      },
+      {
+        "text": "minute count.",
+        "size": 88,
+        "width": 550.469970703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout. Your pace.",
+        "size": 28,
+        "width": 310.79998779296875,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "phone",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Your workout.",
+        "size": 114,
+        "width": 722.0700073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your rules.",
+        "size": 114,
+        "width": 561.5900268554688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your exercises, reps and intervals.",
+        "size": 36,
+        "width": 541.9000244140625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.9",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Your workout.",
+        "size": 114,
+        "width": 722.0700073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your rules.",
+        "size": 114,
+        "width": 561.5900268554688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your exercises, reps and intervals.",
+        "size": 36,
+        "width": 541.9000244140625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.5",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Your workout.",
+        "size": 114,
+        "width": 722.0700073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your rules.",
+        "size": 114,
+        "width": 561.5900268554688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your exercises, reps and intervals.",
+        "size": 36,
+        "width": 541.9000244140625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "ipad-13",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Your workout.",
+        "size": 88,
+        "width": 557.3900146484375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your rules.",
+        "size": 88,
+        "width": 433.510009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your exercises, reps and intervals.",
+        "size": 28,
+        "width": 421.4800109863281,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "phone",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Every round.",
+        "size": 116,
+        "width": 657.9400024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "All recorded.",
+        "size": 116,
+        "width": 674.7000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout history, down to the details.",
+        "size": 36,
+        "width": 657.02001953125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.9",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Every round.",
+        "size": 116,
+        "width": 657.9400024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "All recorded.",
+        "size": 116,
+        "width": 674.7000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout history, down to the details.",
+        "size": 36,
+        "width": 657.02001953125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.5",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Every round.",
+        "size": 116,
+        "width": 657.9400024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "All recorded.",
+        "size": 116,
+        "width": 674.7000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout history, down to the details.",
+        "size": 36,
+        "width": 657.02001953125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "ipad-13",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Every round.",
+        "size": 88,
+        "width": 499.1300048828125,
+        "maxWidth": 725
+      },
+      {
+        "text": "All recorded.",
+        "size": 88,
+        "width": 511.8399963378906,
+        "maxWidth": 725
+      },
+      {
+        "text": "Your workout history, down to the details.",
+        "size": 28,
+        "width": 511.010009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "phone",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Your effort.",
+        "size": 116,
+        "width": 606.5599975585938,
+        "maxWidth": 725
+      },
+      {
+        "text": "In numbers.",
+        "size": 116,
+        "width": 626.9600219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Time, reps and workouts at a glance.",
+        "size": 36,
+        "width": 586.2100219726562,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.9",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Your effort.",
+        "size": 116,
+        "width": 606.5599975585938,
+        "maxWidth": 725
+      },
+      {
+        "text": "In numbers.",
+        "size": 116,
+        "width": 626.9600219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Time, reps and workouts at a glance.",
+        "size": 36,
+        "width": 586.2100219726562,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.5",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Your effort.",
+        "size": 116,
+        "width": 606.5599975585938,
+        "maxWidth": 725
+      },
+      {
+        "text": "In numbers.",
+        "size": 116,
+        "width": 626.9600219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Time, reps and workouts at a glance.",
+        "size": 36,
+        "width": 586.2100219726562,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "ipad-13",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Your effort.",
+        "size": 88,
+        "width": 460.1499938964844,
+        "maxWidth": 725
+      },
+      {
+        "text": "In numbers.",
+        "size": 88,
+        "width": 475.6199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Time, reps and workouts at a glance.",
+        "size": 28,
+        "width": 455.94000244140625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "phone",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Set a goal.",
+        "size": 116,
+        "width": 555.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep going.",
+        "size": 116,
+        "width": 624.1799926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Daily, weekly or monthly. Your choice.",
+        "size": 36,
+        "width": 594.6300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.9",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Set a goal.",
+        "size": 116,
+        "width": 555.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep going.",
+        "size": 116,
+        "width": 624.1799926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Daily, weekly or monthly. Your choice.",
+        "size": 36,
+        "width": 594.6300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.5",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Set a goal.",
+        "size": 116,
+        "width": 555.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep going.",
+        "size": 116,
+        "width": 624.1799926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Daily, weekly or monthly. Your choice.",
+        "size": 36,
+        "width": 594.6300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "ipad-13",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Set a goal.",
+        "size": 88,
+        "width": 421.2699890136719,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep going.",
+        "size": 88,
+        "width": 473.5199890136719,
+        "maxWidth": 725
+      },
+      {
+        "text": "Daily, weekly or monthly. Your choice.",
+        "size": 28,
+        "width": 462.489990234375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "phone",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hear the cue.",
+        "size": 104,
+        "width": 627.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep your flow.",
+        "size": 104,
+        "width": 723.3300170898438,
+        "maxWidth": 725
+      },
+      {
+        "text": "Workout audio. Even with your screen locked.",
+        "size": 36,
+        "width": 721.4099731445312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.9",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hear the cue.",
+        "size": 104,
+        "width": 627.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep your flow.",
+        "size": 104,
+        "width": 723.3300170898438,
+        "maxWidth": 725
+      },
+      {
+        "text": "Workout audio. Even with your screen locked.",
+        "size": 36,
+        "width": 721.4099731445312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "iphone-6.5",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hear the cue.",
+        "size": 104,
+        "width": 627.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep your flow.",
+        "size": 104,
+        "width": 723.3300170898438,
+        "maxWidth": 725
+      },
+      {
+        "text": "Workout audio. Even with your screen locked.",
+        "size": 36,
+        "width": 721.4099731445312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "en-US",
+    "kind": "ipad-13",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Hear the cue.",
+        "size": 88,
+        "width": 531.27001953125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Keep your flow.",
+        "size": 88,
+        "width": 612.0499877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Workout audio. Even with your screen locked.",
+        "size": 28,
+        "width": 561.0900268554688,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "phone",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 116,
+        "width": 659.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "cuenta.",
+        "size": 116,
+        "width": 390.7099914550781,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu entrenamiento. Tu ritmo.",
+        "size": 36,
+        "width": 441.2799987792969,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.9",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 116,
+        "width": 659.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "cuenta.",
+        "size": 116,
+        "width": 390.7099914550781,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu entrenamiento. Tu ritmo.",
+        "size": 36,
+        "width": 441.2799987792969,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.5",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 116,
+        "width": 659.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "cuenta.",
+        "size": 116,
+        "width": 390.7099914550781,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu entrenamiento. Tu ritmo.",
+        "size": 36,
+        "width": 441.2799987792969,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "ipad-13",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 88,
+        "width": 500.1600036621094,
+        "maxWidth": 725
+      },
+      {
+        "text": "cuenta.",
+        "size": 88,
+        "width": 296.3999938964844,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu entrenamiento. Tu ritmo.",
+        "size": 28,
+        "width": 343.2200012207031,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "phone",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Tu sesión.",
+        "size": 116,
+        "width": 543.239990234375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus reglas.",
+        "size": 116,
+        "width": 583.8499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus ejercicios, repeticiones e intervalos.",
+        "size": 36,
+        "width": 635.1300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.9",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Tu sesión.",
+        "size": 116,
+        "width": 543.239990234375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus reglas.",
+        "size": 116,
+        "width": 583.8499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus ejercicios, repeticiones e intervalos.",
+        "size": 36,
+        "width": 635.1300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.5",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Tu sesión.",
+        "size": 116,
+        "width": 543.239990234375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus reglas.",
+        "size": 116,
+        "width": 583.8499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus ejercicios, repeticiones e intervalos.",
+        "size": 36,
+        "width": 635.1300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "ipad-13",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Tu sesión.",
+        "size": 88,
+        "width": 412.1099853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus reglas.",
+        "size": 88,
+        "width": 442.9200134277344,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tus ejercicios, repeticiones e intervalos.",
+        "size": 28,
+        "width": 493.989990234375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "phone",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada ronda",
+        "size": 116,
+        "width": 592.6900024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "guardada.",
+        "size": 116,
+        "width": 525.2899780273438,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu historial, hasta el último detalle.",
+        "size": 36,
+        "width": 554.6099853515625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.9",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada ronda",
+        "size": 116,
+        "width": 592.6900024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "guardada.",
+        "size": 116,
+        "width": 525.2899780273438,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu historial, hasta el último detalle.",
+        "size": 36,
+        "width": 554.6099853515625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.5",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada ronda",
+        "size": 116,
+        "width": 592.6900024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "guardada.",
+        "size": 116,
+        "width": 525.2899780273438,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu historial, hasta el último detalle.",
+        "size": 36,
+        "width": 554.6099853515625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "ipad-13",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada ronda",
+        "size": 88,
+        "width": 449.6300048828125,
+        "maxWidth": 725
+      },
+      {
+        "text": "guardada.",
+        "size": 88,
+        "width": 398.489990234375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tu historial, hasta el último detalle.",
+        "size": 28,
+        "width": 431.3599853515625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "phone",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Tu esfuerzo.",
+        "size": 116,
+        "width": 659.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "En cifras.",
+        "size": 116,
+        "width": 491.70001220703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tiempo, repeticiones y sesiones.",
+        "size": 36,
+        "width": 521.1400146484375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.9",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Tu esfuerzo.",
+        "size": 116,
+        "width": 659.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "En cifras.",
+        "size": 116,
+        "width": 491.70001220703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tiempo, repeticiones y sesiones.",
+        "size": 36,
+        "width": 521.1400146484375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.5",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Tu esfuerzo.",
+        "size": 116,
+        "width": 659.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "En cifras.",
+        "size": 116,
+        "width": 491.70001220703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tiempo, repeticiones y sesiones.",
+        "size": 36,
+        "width": 521.1400146484375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "ipad-13",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Tu esfuerzo.",
+        "size": 88,
+        "width": 500.5899963378906,
+        "maxWidth": 725
+      },
+      {
+        "text": "En cifras.",
+        "size": 88,
+        "width": 373.010009765625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tiempo, repeticiones y sesiones.",
+        "size": 28,
+        "width": 405.3299865722656,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "phone",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fija tu meta.",
+        "size": 103,
+        "width": 577.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue adelante.",
+        "size": 103,
+        "width": 724.1699829101562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Cada día, semana o mes. Tú eliges.",
+        "size": 36,
+        "width": 562.4299926757812,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.9",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fija tu meta.",
+        "size": 103,
+        "width": 577.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue adelante.",
+        "size": 103,
+        "width": 724.1699829101562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Cada día, semana o mes. Tú eliges.",
+        "size": 36,
+        "width": 562.4299926757812,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.5",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fija tu meta.",
+        "size": 103,
+        "width": 577.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue adelante.",
+        "size": 103,
+        "width": 724.1699829101562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Cada día, semana o mes. Tú eliges.",
+        "size": 36,
+        "width": 562.4299926757812,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "ipad-13",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fija tu meta.",
+        "size": 88,
+        "width": 493.6700134277344,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue adelante.",
+        "size": 88,
+        "width": 618.7100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Cada día, semana o mes. Tú eliges.",
+        "size": 28,
+        "width": 437.45001220703125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "phone",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Escucha la señal.",
+        "size": 92.5,
+        "width": 721.7100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue tu ritmo.",
+        "size": 92.5,
+        "width": 620.8499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Señales sonoras con la pantalla bloqueada.",
+        "size": 36,
+        "width": 693.2999877929688,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.9",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Escucha la señal.",
+        "size": 92.5,
+        "width": 721.7100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue tu ritmo.",
+        "size": 92.5,
+        "width": 620.8499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Señales sonoras con la pantalla bloqueada.",
+        "size": 36,
+        "width": 693.2999877929688,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "iphone-6.5",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Escucha la señal.",
+        "size": 92.5,
+        "width": 721.7100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue tu ritmo.",
+        "size": 92.5,
+        "width": 620.8499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Señales sonoras con la pantalla bloqueada.",
+        "size": 36,
+        "width": 693.2999877929688,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "kind": "ipad-13",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Escucha la señal.",
+        "size": 88,
+        "width": 686.5999755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sigue tu ritmo.",
+        "size": 88,
+        "width": 590.6500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Señales sonoras con la pantalla bloqueada.",
+        "size": 28,
+        "width": 539.22998046875,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "phone",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Chaque minute",
+        "size": 106,
+        "width": 723.2100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "compte.",
+        "size": 106,
+        "width": 391.70001220703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Votre séance. Votre rythme.",
+        "size": 36,
+        "width": 443.0400085449219,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.9",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Chaque minute",
+        "size": 106,
+        "width": 723.2100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "compte.",
+        "size": 106,
+        "width": 391.70001220703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Votre séance. Votre rythme.",
+        "size": 36,
+        "width": 443.0400085449219,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.5",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Chaque minute",
+        "size": 106,
+        "width": 723.2100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "compte.",
+        "size": 106,
+        "width": 391.70001220703125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Votre séance. Votre rythme.",
+        "size": 36,
+        "width": 443.0400085449219,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "ipad-13",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Chaque minute",
+        "size": 88,
+        "width": 600.4000244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "compte.",
+        "size": 88,
+        "width": 325.19000244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Votre séance. Votre rythme.",
+        "size": 28,
+        "width": 344.5899963378906,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "phone",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Vos exercices.",
+        "size": 109.5,
+        "width": 722.3900146484375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Vos règles.",
+        "size": 109.5,
+        "width": 556.7000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Répétitions, intervalles et tours.",
+        "size": 36,
+        "width": 500.8900146484375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.9",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Vos exercices.",
+        "size": 109.5,
+        "width": 722.3900146484375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Vos règles.",
+        "size": 109.5,
+        "width": 556.7000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Répétitions, intervalles et tours.",
+        "size": 36,
+        "width": 500.8900146484375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.5",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Vos exercices.",
+        "size": 109.5,
+        "width": 722.3900146484375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Vos règles.",
+        "size": 109.5,
+        "width": 556.7000122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Répétitions, intervalles et tours.",
+        "size": 36,
+        "width": 500.8900146484375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "ipad-13",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Vos exercices.",
+        "size": 88,
+        "width": 580.5499877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Vos règles.",
+        "size": 88,
+        "width": 447.3900146484375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Répétitions, intervalles et tours.",
+        "size": 28,
+        "width": 389.5799865722656,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "phone",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Chaque séance,",
+        "size": 101,
+        "width": 722.72998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "en mémoire.",
+        "size": 101,
+        "width": 573.4000244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "L’historique de vos séances, en détail.",
+        "size": 36,
+        "width": 598.010009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.9",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Chaque séance,",
+        "size": 101,
+        "width": 722.72998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "en mémoire.",
+        "size": 101,
+        "width": 573.4000244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "L’historique de vos séances, en détail.",
+        "size": 36,
+        "width": 598.010009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.5",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Chaque séance,",
+        "size": 101,
+        "width": 722.72998046875,
+        "maxWidth": 725
+      },
+      {
+        "text": "en mémoire.",
+        "size": 101,
+        "width": 573.4000244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "L’historique de vos séances, en détail.",
+        "size": 36,
+        "width": 598.010009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "ipad-13",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Chaque séance,",
+        "size": 88,
+        "width": 629.7100219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "en mémoire.",
+        "size": 88,
+        "width": 499.6000061035156,
+        "maxWidth": 725
+      },
+      {
+        "text": "L’historique de vos séances, en détail.",
+        "size": 28,
+        "width": 465.1199951171875,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "phone",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Votre effort,",
+        "size": 116,
+        "width": 644.1199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "en chiffres.",
+        "size": 116,
+        "width": 599.6500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Temps, répétitions et séances.",
+        "size": 36,
+        "width": 486.92999267578125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.9",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Votre effort,",
+        "size": 116,
+        "width": 644.1199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "en chiffres.",
+        "size": 116,
+        "width": 599.6500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Temps, répétitions et séances.",
+        "size": 36,
+        "width": 486.92999267578125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.5",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Votre effort,",
+        "size": 116,
+        "width": 644.1199951171875,
+        "maxWidth": 725
+      },
+      {
+        "text": "en chiffres.",
+        "size": 116,
+        "width": 599.6500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Temps, répétitions et séances.",
+        "size": 36,
+        "width": 486.92999267578125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "ipad-13",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Votre effort,",
+        "size": 88,
+        "width": 488.6400146484375,
+        "maxWidth": 725
+      },
+      {
+        "text": "en chiffres.",
+        "size": 88,
+        "width": 454.9100036621094,
+        "maxWidth": 725
+      },
+      {
+        "text": "Temps, répétitions et séances.",
+        "size": 28,
+        "width": 378.7200012207031,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "phone",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fixez un cap.",
+        "size": 90,
+        "width": 533.4500122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 90,
+        "width": 723.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Chaque jour, semaine ou mois.",
+        "size": 36,
+        "width": 489.6000061035156,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.9",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fixez un cap.",
+        "size": 90,
+        "width": 533.4500122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 90,
+        "width": 723.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Chaque jour, semaine ou mois.",
+        "size": 36,
+        "width": 489.6000061035156,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.5",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fixez un cap.",
+        "size": 90,
+        "width": 533.4500122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 90,
+        "width": 723.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Chaque jour, semaine ou mois.",
+        "size": 36,
+        "width": 489.6000061035156,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "ipad-13",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Fixez un cap.",
+        "size": 88,
+        "width": 521.5999755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 88,
+        "width": 707.739990234375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Chaque jour, semaine ou mois.",
+        "size": 28,
+        "width": 380.79998779296875,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "phone",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Écoutez le signal.",
+        "size": 90,
+        "width": 715.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 90,
+        "width": 723.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Signaux sonores, même écran verrouillé.",
+        "size": 36,
+        "width": 644.6300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.9",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Écoutez le signal.",
+        "size": 90,
+        "width": 715.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 90,
+        "width": 723.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Signaux sonores, même écran verrouillé.",
+        "size": 36,
+        "width": 644.6300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "iphone-6.5",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Écoutez le signal.",
+        "size": 90,
+        "width": 715.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 90,
+        "width": 723.8200073242188,
+        "maxWidth": 725
+      },
+      {
+        "text": "Signaux sonores, même écran verrouillé.",
+        "size": 36,
+        "width": 644.6300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "kind": "ipad-13",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Écoutez le signal.",
+        "size": 88,
+        "width": 699.530029296875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Gardez le rythme.",
+        "size": 88,
+        "width": 707.739990234375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Signaux sonores, même écran verrouillé.",
+        "size": 28,
+        "width": 501.3800048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "phone",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 116,
+        "width": 659.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "conta.",
+        "size": 116,
+        "width": 327.2699890136719,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu treino. Seu ritmo.",
+        "size": 36,
+        "width": 342.80999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.9",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 116,
+        "width": 659.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "conta.",
+        "size": 116,
+        "width": 327.2699890136719,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu treino. Seu ritmo.",
+        "size": 36,
+        "width": 342.80999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.5",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 116,
+        "width": 659.2999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "conta.",
+        "size": 116,
+        "width": 327.2699890136719,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu treino. Seu ritmo.",
+        "size": 36,
+        "width": 342.80999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "ipad-13",
+    "slide": "01-timer",
+    "metrics": [
+      {
+        "text": "Cada minuto",
+        "size": 88,
+        "width": 500.1600036621094,
+        "maxWidth": 725
+      },
+      {
+        "text": "conta.",
+        "size": 88,
+        "width": 248.27000427246094,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu treino. Seu ritmo.",
+        "size": 28,
+        "width": 266.6300048828125,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "phone",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Seu treino.",
+        "size": 116,
+        "width": 573.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Suas regras.",
+        "size": 116,
+        "width": 658.9600219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seus exercícios, repetições e intervalos.",
+        "size": 36,
+        "width": 636.2100219726562,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.9",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Seu treino.",
+        "size": 116,
+        "width": 573.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Suas regras.",
+        "size": 116,
+        "width": 658.9600219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seus exercícios, repetições e intervalos.",
+        "size": 36,
+        "width": 636.2100219726562,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.5",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Seu treino.",
+        "size": 116,
+        "width": 573.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Suas regras.",
+        "size": 116,
+        "width": 658.9600219726562,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seus exercícios, repetições e intervalos.",
+        "size": 36,
+        "width": 636.2100219726562,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "ipad-13",
+    "slide": "02-workout",
+    "metrics": [
+      {
+        "text": "Seu treino.",
+        "size": 88,
+        "width": 435.0199890136719,
+        "maxWidth": 725
+      },
+      {
+        "text": "Suas regras.",
+        "size": 88,
+        "width": 499.8999938964844,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seus exercícios, repetições e intervalos.",
+        "size": 28,
+        "width": 494.8299865722656,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "phone",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada treino",
+        "size": 116,
+        "width": 601.6900024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "registrado.",
+        "size": 116,
+        "width": 573.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu histórico, até o último detalhe.",
+        "size": 36,
+        "width": 551.2000122070312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.9",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada treino",
+        "size": 116,
+        "width": 601.6900024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "registrado.",
+        "size": 116,
+        "width": 573.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu histórico, até o último detalhe.",
+        "size": 36,
+        "width": 551.2000122070312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.5",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada treino",
+        "size": 116,
+        "width": 601.6900024414062,
+        "maxWidth": 725
+      },
+      {
+        "text": "registrado.",
+        "size": 116,
+        "width": 573.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu histórico, até o último detalhe.",
+        "size": 36,
+        "width": 551.2000122070312,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "ipad-13",
+    "slide": "03-history",
+    "metrics": [
+      {
+        "text": "Cada treino",
+        "size": 88,
+        "width": 456.4599914550781,
+        "maxWidth": 725
+      },
+      {
+        "text": "registrado.",
+        "size": 88,
+        "width": 434.79998779296875,
+        "maxWidth": 725
+      },
+      {
+        "text": "Seu histórico, até o último detalhe.",
+        "size": 28,
+        "width": 428.7099914550781,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "phone",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Seu esforço.",
+        "size": 116,
+        "width": 663.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Em números.",
+        "size": 116,
+        "width": 689.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tempo, repetições e sessões.",
+        "size": 36,
+        "width": 474.05999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.9",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Seu esforço.",
+        "size": 116,
+        "width": 663.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Em números.",
+        "size": 116,
+        "width": 689.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tempo, repetições e sessões.",
+        "size": 36,
+        "width": 474.05999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.5",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Seu esforço.",
+        "size": 116,
+        "width": 663.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Em números.",
+        "size": 116,
+        "width": 689.1500244140625,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tempo, repetições e sessões.",
+        "size": 36,
+        "width": 474.05999755859375,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "ipad-13",
+    "slide": "04-stats",
+    "metrics": [
+      {
+        "text": "Seu esforço.",
+        "size": 88,
+        "width": 503.0799865722656,
+        "maxWidth": 725
+      },
+      {
+        "text": "Em números.",
+        "size": 88,
+        "width": 522.7999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Tempo, repetições e sessões.",
+        "size": 28,
+        "width": 368.7200012207031,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "phone",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Defina metas.",
+        "size": 104,
+        "width": 651.52001953125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga em frente.",
+        "size": 104,
+        "width": 721.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "A cada dia, semana ou mês. Você escolhe.",
+        "size": 36,
+        "width": 681.7899780273438,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.9",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Defina metas.",
+        "size": 104,
+        "width": 651.52001953125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga em frente.",
+        "size": 104,
+        "width": 721.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "A cada dia, semana ou mês. Você escolhe.",
+        "size": 36,
+        "width": 681.7899780273438,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.5",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Defina metas.",
+        "size": 104,
+        "width": 651.52001953125,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga em frente.",
+        "size": 104,
+        "width": 721.8599853515625,
+        "maxWidth": 725
+      },
+      {
+        "text": "A cada dia, semana ou mês. Você escolhe.",
+        "size": 36,
+        "width": 681.7899780273438,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "ipad-13",
+    "slide": "05-goals",
+    "metrics": [
+      {
+        "text": "Defina metas.",
+        "size": 88,
+        "width": 551.2899780273438,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga em frente.",
+        "size": 88,
+        "width": 610.7999877929688,
+        "maxWidth": 725
+      },
+      {
+        "text": "A cada dia, semana ou mês. Você escolhe.",
+        "size": 28,
+        "width": 530.280029296875,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "phone",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Ouça o sinal.",
+        "size": 105.5,
+        "width": 614.3499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga seu ritmo.",
+        "size": 105.5,
+        "width": 722.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sinais sonoros com a tela bloqueada.",
+        "size": 36,
+        "width": 599.260009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.9",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Ouça o sinal.",
+        "size": 105.5,
+        "width": 614.3499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga seu ritmo.",
+        "size": 105.5,
+        "width": 722.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sinais sonoros com a tela bloqueada.",
+        "size": 36,
+        "width": 599.260009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "iphone-6.5",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Ouça o sinal.",
+        "size": 105.5,
+        "width": 614.3499755859375,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga seu ritmo.",
+        "size": 105.5,
+        "width": 722.4299926757812,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sinais sonoros com a tela bloqueada.",
+        "size": 36,
+        "width": 599.260009765625,
+        "maxWidth": 725
+      }
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "kind": "ipad-13",
+    "slide": "06-focus",
+    "metrics": [
+      {
+        "text": "Ouça o sinal.",
+        "size": 88,
+        "width": 512.4500122070312,
+        "maxWidth": 725
+      },
+      {
+        "text": "Siga seu ritmo.",
+        "size": 88,
+        "width": 602.5900268554688,
+        "maxWidth": 725
+      },
+      {
+        "text": "Sinais sonoros com a tela bloqueada.",
+        "size": 28,
+        "width": 466.0899963378906,
+        "maxWidth": 725
+      }
+    ]
+  }
+]

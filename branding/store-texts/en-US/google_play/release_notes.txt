@@ -1,0 +1,5 @@
+• Audio cues for countdowns, new rounds and workout completion.
+• Train with your screen locked and pause or resume from the same point.
+• Adjust reps, intervals and your round target during workouts.
+• Detailed workout history with settings for each round.
+• Statistics and goals reflect changes made during your workout.

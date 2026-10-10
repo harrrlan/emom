@@ -1,0 +1,5 @@
+• Signaux sonores pour le compte à rebours, les tours et la fin de séance.
+• Entraînement avec l’écran verrouillé et reprise au point de pause.
+• Ajustement des répétitions, des intervalles et des tours pendant la séance.
+• Historique détaillé avec les réglages de chaque tour.
+• Statistiques et objectifs tenant compte des changements pendant la séance.

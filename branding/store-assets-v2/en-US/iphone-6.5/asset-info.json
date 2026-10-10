@@ -1,0 +1,14 @@
+{
+  "file": "01-timer-clean-v2.png",
+  "locale": "en-US",
+  "store": "Apple App Store",
+  "device": "iPhone 6.5-inch",
+  "width": 1242,
+  "height": 2688,
+  "alpha": false,
+  "bytes": 1403354,
+  "mode": "built-in image_gen plus exact app screenshot compositing",
+  "sourceCapture": "C:/projekte/emom/branding/store-assets/source/captures/ios-phone/en/01-timer.png",
+  "prompt": "prompt.txt",
+  "note": "Flutter capture with iOS platform settings, generated on Windows with Roboto system-font substitutions; not captured on a physical iPhone."
+}

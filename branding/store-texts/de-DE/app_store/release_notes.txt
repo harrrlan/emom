@@ -1,0 +1,5 @@
+• Tonsignale für Countdown, Rundenwechsel und Trainingsende.
+• Training mit gesperrtem Bildschirm und präzises Pause/Fortsetzen.
+• Wiederholungen, Intervalle und Rundenziel während des Workouts anpassen.
+• Detaillierter Verlauf mit Einstellungen pro Runde.
+• Statistiken und Ziele berücksichtigen Änderungen während des Trainings.

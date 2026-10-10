@@ -1,0 +1,38 @@
+name: emom
+
+description: EMOM Timer
+publish_to: "none"
+
+version: 1.1.0+4
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/foreground.png" # Standard für iOS
+  adaptive_icon_background: "assets/icons/background.png" # Hintergrund für Android
+  adaptive_icon_foreground: "assets/icons/foreground.png" # Vordergrund für Android
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.1
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  change_app_package_name: ^1.5.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/

@@ -1,0 +1,52 @@
+[
+  {
+    "locale": "de-DE",
+    "title": 30,
+    "subtitle": 28,
+    "short": 80,
+    "promo": 153,
+    "description": 2097,
+    "release": 330,
+    "keywordsBytes": 87
+  },
+  {
+    "locale": "en-US",
+    "title": 28,
+    "subtitle": 27,
+    "short": 77,
+    "promo": 134,
+    "description": 1898,
+    "release": 322,
+    "keywordsBytes": 84
+  },
+  {
+    "locale": "es-ES",
+    "title": 29,
+    "subtitle": 24,
+    "short": 76,
+    "promo": 146,
+    "description": 2144,
+    "release": 359,
+    "keywordsBytes": 83
+  },
+  {
+    "locale": "fr-FR",
+    "title": 30,
+    "subtitle": 25,
+    "short": 74,
+    "promo": 147,
+    "description": 2288,
+    "release": 354,
+    "keywordsBytes": 88
+  },
+  {
+    "locale": "pt-BR",
+    "title": 28,
+    "subtitle": 30,
+    "short": 74,
+    "promo": 130,
+    "description": 2045,
+    "release": 331,
+    "keywordsBytes": 87
+  }
+]

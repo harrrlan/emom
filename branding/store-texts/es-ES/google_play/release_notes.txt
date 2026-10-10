@@ -1,0 +1,5 @@
+• Señales sonoras para la cuenta atrás, las rondas y el final del entrenamiento.
+• Entrena con la pantalla bloqueada y pausa o continúa desde el mismo punto.
+• Ajusta repeticiones, intervalos y rondas durante la sesión.
+• Historial detallado con la configuración de cada ronda.
+• Estadísticas y objetivos que reflejan los cambios realizados durante la sesión.

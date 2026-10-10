@@ -1,0 +1,5 @@
+• Sinais sonoros para a contagem regressiva, as rodadas e o fim do treino.
+• Treino com a tela bloqueada e retomada no ponto da pausa.
+• Ajuste de repetições, intervalos e rodadas durante a sessão.
+• Histórico detalhado com as configurações de cada rodada.
+• Estatísticas e metas que refletem as alterações feitas durante a sessão.
