@@ -3,44 +3,47 @@ import UIKit
 import AVFoundation
 
 @main
-@objc class AppDelegate: FlutterAppDelegate {
+@objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
   private var workoutAudio: WorkoutAudio?
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
-    GeneratedPluginRegistrant.register(with: self)
-    if let controller = window?.rootViewController as? FlutterViewController {
-      let audio = WorkoutAudio()
-      workoutAudio = audio
-      let channel = FlutterMethodChannel(name: "com.harlan.emom/workout",
-                                         binaryMessenger: controller.binaryMessenger)
-      channel.setMethodCallHandler { call, result in
-        do {
-          switch call.method {
-          case "start":
-            try audio.start(call.arguments as? [String: Any] ?? [:])
-          case "options":
-            audio.options(call.arguments as? [String: Any] ?? [:])
-          case "timeline":
-            try audio.updateTimeline(call.arguments as? [String: Any] ?? [:])
-          case "stop":
-            audio.stop()
-          case "complete":
-            // The audio timeline finishes independently of a suspended Flutter UI.
-            UIApplication.shared.isIdleTimerDisabled = false
-          default:
-            result(FlutterMethodNotImplemented)
-            return
-          }
-          result(nil)
-        } catch {
+    return super.application(application, didFinishLaunchingWithOptions: launchOptions)
+  }
+
+  // With the UIScene lifecycle (required from iOS 27) there is no window yet in
+  // didFinishLaunching, so plugins and channels attach to the engine here.
+  func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
+    GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
+    let audio = WorkoutAudio()
+    workoutAudio = audio
+    let channel = FlutterMethodChannel(name: "com.harlan.emom/workout",
+                                       binaryMessenger: engineBridge.applicationRegistrar.messenger())
+    channel.setMethodCallHandler { call, result in
+      do {
+        switch call.method {
+        case "start":
+          try audio.start(call.arguments as? [String: Any] ?? [:])
+        case "options":
+          audio.options(call.arguments as? [String: Any] ?? [:])
+        case "timeline":
+          try audio.updateTimeline(call.arguments as? [String: Any] ?? [:])
+        case "stop":
           audio.stop()
-          result(FlutterError(code: "workout_audio", message: error.localizedDescription, details: nil))
+        case "complete":
+          // The audio timeline finishes independently of a suspended Flutter UI.
+          UIApplication.shared.isIdleTimerDisabled = false
+        default:
+          result(FlutterMethodNotImplemented)
+          return
         }
+        result(nil)
+      } catch {
+        audio.stop()
+        result(FlutterError(code: "workout_audio", message: error.localizedDescription, details: nil))
       }
     }
-    return super.application(application, didFinishLaunchingWithOptions: launchOptions)
   }
 }
 
